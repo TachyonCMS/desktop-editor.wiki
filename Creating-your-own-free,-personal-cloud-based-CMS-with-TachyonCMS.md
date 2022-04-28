@@ -4,7 +4,7 @@ Use of the  local editor is simplest way to maintain "local first" goals. The da
 
 ### Using a manual Git process
 
-By far the easiest and pretty much foolproof method is to use a standard git flow where you commit and push your changes manually. Currently that would be an external git process of your choosing. Later versions of the editor will support Git natively. To do this you just need to use a root directory within a git repo and perform the standard git operations to save your edits. 
+By far the easiest and pretty much foolproof method is to use a standard git flow where you commit and push your changes manually. Currently that would be an external git process of your choosing. Later versions of the editor will support Git natively. To do this you just need to use a root directory within a git repo and perform the standard git operations to save and share your edits. 
 
 ### Advantages of a Git-based CMS flow
 
