@@ -5,3 +5,7 @@ RClone supports a huge number of [cloud storage providers](https://rclone.org/ov
 ## Installing RClone
 
 https://rclone.org/install/
+
+## Map Google Drive
+
+https://rclone.org/drive/
