@@ -8,7 +8,7 @@ https://rclone.org/install/
 
 ## Map Google Drive
 
-### Create a key
+### Create a client ID to reduce the chance of rate limiting
 
 [More details on creating keys](https://rclone.org/drive/#making-your-own-client-id)
 
