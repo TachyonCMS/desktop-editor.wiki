@@ -8,4 +8,11 @@ https://rclone.org/install/
 
 ## Map Google Drive
 
-https://rclone.org/drive/
+### Create a key
+
+[More details on creating keys](https://rclone.org/drive/#making-your-own-client-id)
+
+### 
+
+[More details](https://rclone.org/drive/)
+
